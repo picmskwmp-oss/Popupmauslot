@@ -2,7 +2,7 @@
 
 (function () {
   const IMG = [
-    "https://www.image2url.com/r2/default/files/1787986347268-831b788e-5f1f-464b-ad9f-847678d3e4d0.png",
+    "https://www.image2url.com/r2/default/files/1794784814032-1ce1261a-2e06-4e48-8696-84e3facf5a94.png",
     "https://www.image2url.com/r2/default/files/1787986318261-037b4803-7693-47d3-ab2e-17342a38678c.png",
   ];
 
