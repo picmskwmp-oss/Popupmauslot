@@ -696,6 +696,23 @@
           target="_blank"
           rel="noopener noreferrer"
         >
+          Pengaduan Member
+        </a>
+
+        <a
+          class="mauslot-btn"
+          href="https://urlmsshorten.com/telegram-official"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Telegram Gacor
+        </a>
+
+        <button
+          type="button"
+          class="mauslot-ok"
+          id="mauslot-ok"
+        >
           OK
         </button>
 
