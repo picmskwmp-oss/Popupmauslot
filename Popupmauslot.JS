@@ -3,7 +3,7 @@
 (function () {
   const IMG = [
     "http://plcl.me/images/KEHKv.jpg",
-    "http://plcl.me/images/q3CDz.jpg",
+    "http://plcl.me/images/Ua3ke.jpg",
   ];
 
   const DELAY_KEY = "popup_delay_1h";
